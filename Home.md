@@ -1,3 +1,3 @@
-TODO
- sqlite
- spring security
+### TODO
+* sqlite
+* spring security
